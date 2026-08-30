@@ -1,13 +1,17 @@
 # DISHIKA Portfolio
-Simple dark, responsive portfolio using only HTML, CSS and JavaScript.
 
-## Add your photo
-Put your photo at:
-`images/dishika.jpg`
+Responsive dark portfolio made with HTML, CSS and JavaScript.
 
-## Make it live
-Upload the folder contents to GitHub and enable GitHub Pages:
-Settings → Pages → Deploy from branch → main → root.
+## Files to add
+- Your photo: `images/mine.jpeg`
+- Certificates:
+  - `certificates/programming-python.pdf`
+  - `certificates/cyber-security.pdf`
+  - `certificates/certificate-3.pdf` (optional)
+- CV: `documents/Dishika_CV.pdf`
+- Research report: `documents/FINAL-REPORT-K25.pdf`
 
-## Later
-Replace the `#` links for CV and Research Paper in `index.html` with your actual files.
+The PDF links use `target="_blank"` so browsers can display PDFs in a new tab when the server/browser allows inline PDF viewing.
+
+## GitHub Pages
+Upload the contents to your repository and enable GitHub Pages from Settings → Pages.
